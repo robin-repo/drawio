@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="BGwFduM_gV27nZACMuXZ">
-    <mxGraphModel dx="5255" dy="2853" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="3075" dy="1990" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -8,38 +8,39 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="酒店省份处理" vertex="1">
-          <mxGeometry height="60" width="120" x="155" y="-259.5" as="geometry" />
+          <mxGeometry height="60" width="120" x="210" y="-262.5" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-5" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="14" y="174" as="sourcePoint" />
-            <mxPoint x="-186" y="233" as="targetPoint" />
+            <mxPoint x="69" y="171" as="sourcePoint" />
+            <mxPoint x="-131" y="230" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-131" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-8">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="明确city并且city_code没问题的&lt;div&gt;查找city表中的省份id&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="204" x="120" y="-15" as="geometry" />
+          <mxGeometry height="60" width="204" x="175" y="-18" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-12" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-11">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份id存在的" vertex="1">
-          <mxGeometry height="60" width="120" x="-254" y="234" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="hst_sys_city表中province_id不为0且关联hst_sys_province存在的" vertex="1">
+          <mxGeometry height="60" width="169" x="-223.5" y="230" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份id不存在的（查找不到也算不存在）" vertex="1">
-          <mxGeometry height="55" width="126" x="651" y="-15" as="geometry" />
+          <mxGeometry height="55" width="126" x="706" y="-18" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-13" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-14">
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-13" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;">
           <mxGeometry relative="1" x="-0.4035" as="geometry">
             <Array as="points">
-              <mxPoint x="-194" y="442.7" />
-              <mxPoint x="-353.2" y="442.7" />
-              <mxPoint x="-353.2" y="441.1" />
-              <mxPoint x="-516" y="441.1" />
+              <mxPoint x="-253" y="439.7" />
+              <mxPoint x="-412.2" y="439.7" />
+              <mxPoint x="-412.2" y="438.1" />
+              <mxPoint x="-575" y="438.1" />
             </Array>
-            <mxPoint x="-367.05555555555554" y="470.2777777777778" as="targetPoint" />
+            <mxPoint x="-252.99999999999955" y="412" as="sourcePoint" />
+            <mxPoint x="-972" y="442" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-17" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-15">
@@ -51,14 +52,14 @@
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-26" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-25">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="检查酒店表里面的省份Code/省份名称" vertex="1">
-          <mxGeometry height="60" width="120" x="-254" y="355" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="检查hst_hotel表中的province_code和province字段" vertex="1">
+          <mxGeometry height="60" width="120" x="-199" y="352" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-19" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-18">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="酒店省份Code和省份名称都不存在的" vertex="1">
-          <mxGeometry height="60" width="178" x="-1091" y="415" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="场景1：hst_hotel表中province_code为0的，且hst_hotel表中的province为空的" vertex="1">
+          <mxGeometry height="60" width="178" x="-1048" y="425" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-56" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-53">
           <mxGeometry relative="1" as="geometry" />
@@ -68,14 +69,14 @@
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-89" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="1658.333333333334" y="594.057971014493" as="targetPoint" />
+            <mxPoint x="1713.333333333334" y="591.057971014493" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份Code和省份名称都存在的" vertex="1">
-          <mxGeometry height="60" width="120" x="689" y="470" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="场景4：hst_hotel表中的province不为空，province_code不为0" vertex="1">
+          <mxGeometry height="60" width="345" x="744" y="467" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="赋值省份Code和省份名称" vertex="1">
-          <mxGeometry height="60" width="120" x="-1062" y="754" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="填充hst_sys_city关联的province_code和province_name" vertex="1">
+          <mxGeometry height="60" width="120" x="-1013" y="709" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-28" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-21" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-27">
           <mxGeometry relative="1" as="geometry" />
@@ -86,14 +87,14 @@
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-45" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-21" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-43">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="酒店省份Code存在的&lt;div&gt;但省份名称不存在的&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="178" x="-646" y="459" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="场景2：hst_hotel表中province_code不为0，但是province为空的" vertex="1">
+          <mxGeometry height="60" width="224" x="-705" y="456" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-33" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-24" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-32">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份Code存在省份表，但是内容不匹配的" vertex="1">
-          <mxGeometry height="60" width="120" x="-568" y="581" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="场景2.2：hst_hotel表中的province_code在hst_sys_province表存在的，但是和hst_sys_city表关联的province_code不一致" vertex="1">
+          <mxGeometry height="91" width="207" x="-613" y="570" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-36" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-25" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-34">
           <mxGeometry relative="1" as="geometry" />
@@ -104,62 +105,66 @@
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-50" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-25" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-49">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份名称存在的，但省份Code不存在" vertex="1">
-          <mxGeometry height="60" width="120" x="35" y="470" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="场景3：hst_hotel表中的province不为空，prpvince_code为0&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="231" x="124" y="463" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-31" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-27" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-30">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份Code存在省份份表，但是内容匹配的" vertex="1">
-          <mxGeometry height="60" width="120" x="-360" y="586" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="场景2.3：hst_hotel表中的province_code在hst_sys_province表存在的，和hst_sys_city表关联的province_code一致的" vertex="1">
+          <mxGeometry height="60" width="204" x="-370" y="575" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="赋值省份名称" vertex="1">
-          <mxGeometry height="60" width="120" x="-360" y="764" as="geometry" />
-        </mxCell>
+        <UserObject label="填充hst_sys_city关联的province_name" tooltip="select top 1 a.hid,a.country_code,a.[country] ,a.[province_code] , a.[province], a.city_code,a.[city],b.[city_name] ,b.[city_enname] ,b.[city_code],&#xa;  b.province_id, c.[country_code],c.[country_enname] ,c.[country_enname] , d.[province_name] ,d.[province_enname] ,d.[province_code],d.[province_id],&#xa;  p.[province_id] ,p.[province_name] ,p.[province_code] ,p.[province_enname] &#xa;  from [hst_hotel] a with(nolock)&#xa;inner join [hst_sys_city] b with(nolock) on a.[city_code] = b.[city_code]&#xa;inner join [hst_sys_province] p with(nolock) on b.[province_id] = p.[province_id] &#xa;inner join [hst_sys_country] c  with(nolock) on c.[country_code]  = a.[country_code] and b.[country_id] = c.[country_id] &#xa;left join [hst_sys_province] d with(nolock) on a.[province_code] = d.[province_code]  &#xa;where a.[province] = &#39;&#39; and a.[province_code] &gt;0 and d.[province_id] = b.[province_id] " id="m8Ez13_6EAj-P-pEyYeD-30">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;points=[[0,0,1,0,0],[0.25,0,1,0,0],[0.5,0,1,0,0],[0.75,0,1,0,0],[1,0,1,0,0],[0,0.25,1,0,0],[0,0.5,1,0,0],[0,0.75,1,0,0],[1,0.25,1,0,0],[1,0.5,1,0,0],[1,0.75,1,0,0],[0,1,1,0,0],[0.25,1,1,0,0],[0.5,1,1,0,0],[0.75,1,1,0,0],[1,1,1,0,0],[0.611922,0.440278,0,0,0]];" vertex="1">
+            <mxGeometry height="60" width="137" x="-336.5" y="753" as="geometry" />
+          </mxCell>
+        </UserObject>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="人工核查/决定更新" vertex="1">
-          <mxGeometry height="60" width="120" x="-568" y="760" as="geometry" />
+          <mxGeometry height="60" width="120" x="-569.5" y="749" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-48" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-34" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-39">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份名称存在省份表，但是Code不匹配的" vertex="1">
-          <mxGeometry height="60" width="120" x="-121" y="595" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="场景3.1：hst_hotel表中的province在hst_sys_province表中存在相同的名称，但是和hst_sys_city中province不一样" vertex="1">
+          <mxGeometry height="60" width="212" x="-115" y="592" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-41" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-35" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.426;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-40">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份名称存在省份份表，但是内容匹配的" vertex="1">
-          <mxGeometry height="60" width="120" x="249" y="594" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="场景3.3：hst_hotel表中的province在hst_sys_province表中存在的" vertex="1">
+          <mxGeometry height="60" width="120" x="358" y="586" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="人工核查/决定更新" vertex="1">
-          <mxGeometry height="60" width="120" x="-121" y="767" as="geometry" />
+          <mxGeometry height="60" width="120" x="-69" y="761" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="赋值省份Code" vertex="1">
-          <mxGeometry height="60" width="120" x="256" y="764" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="填充hst_sys_city关联的province_code" vertex="1">
+          <mxGeometry height="60" width="120" x="366" y="759" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-47" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-43" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-46">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份Code不存在省份表" vertex="1">
-          <mxGeometry height="60" width="120" x="-756" y="574" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;points=[[0,0,1,0,0],[0.25,0,1,0,0],[0.5,0,1,0,0],[0.75,0,1,0,0],[1,0,1,0,0],[0,0.25,1,0,0],[0,0.5,1,0,0],[0,0.75,1,0,0],[1,0.25,1,0,0],[1,0.5,1,0,0],[1,0.75,1,0,0],[0,1,1,0,0],[0.25,1,1,0,0],[0.5,1,1,0,0],[0.75,1,1,0,0],[1,1,1,0,0],[0.421377,0.575845,0,0,0]];" value="场景2.1：hst_hotel表中province_code在hst_sys_province表中不存在的" vertex="1">
+          <mxGeometry height="60" width="199" x="-863" y="565" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="赋值省份Code/省份名称" vertex="1">
-          <mxGeometry height="60" width="120" x="-756" y="754" as="geometry" />
-        </mxCell>
+        <object label="填充hst_sys_city关联的province_code和province_name&lt;div&gt;（情况较少，可最后考虑）&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" tooltip="select top 1 a.hid,a.country_code,a.[country] ,a.[province_code] , a.[province], a.city_code,a.[city],b.[city_name] ,b.[city_enname] ,b.[city_code],&#xa;  b.province_id, c.[country_code],c.[country_enname] ,c.[country_enname] , d.[province_name] ,d.[province_enname] ,d.[province_code],d.[province_id],&#xa;  p.[province_id] ,p.[province_name] ,p.[province_code] ,p.[province_enname] &#xa;  from [hst_hotel] a with(nolock)&#xa;inner join [hst_sys_city] b with(nolock) on a.[city_code] = b.[city_code]&#xa;inner join [hst_sys_province] p with(nolock) on b.[province_id] = p.[province_id] &#xa;inner join [hst_sys_country] c  with(nolock) on c.[country_code]  = a.[country_code] and b.[country_id] = c.[country_id] &#xa;left join [hst_sys_province] d with(nolock) on a.[province_code] = d.[province_code]  &#xa;where a.[province] = &#39;&#39; and a.[province_code] &gt;0 and d.[province_id]  is  null" id="m8Ez13_6EAj-P-pEyYeD-46">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" vertex="1">
+            <mxGeometry height="114" width="193" x="-860" y="737" as="geometry" />
+          </mxCell>
+        </object>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-52" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-49" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-51">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份名称不存在省份表" vertex="1">
-          <mxGeometry height="60" width="120" x="56" y="599" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="场景3.2：hst_hotel表中的province在hst_sys_province表中不存在" vertex="1">
+          <mxGeometry height="60" width="204" x="131" y="592" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-51" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="赋值省份Code/省份名称" vertex="1">
-          <mxGeometry height="60" width="120" x="56" y="764" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-51" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="填充hst_sys_city关联的province_code和province_name，&lt;div&gt;（情况较少，可最后考虑）&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="91" width="190" x="131" y="761" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-59" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-53" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-58">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-53" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份名称存在省份表,但省份Code不存在" vertex="1">
-          <mxGeometry height="60" width="120" x="496" y="589" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-53" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="场景4.1：hst_hotel表中的province在hst_sys_province表中存在的,但是province_code在hst_sys_province表中不存在" vertex="1">
+          <mxGeometry height="60" width="281" x="535" y="592" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-82" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-54" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-80">
           <mxGeometry relative="1" as="geometry" />
@@ -167,12 +172,12 @@
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-83" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-54" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-81">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-54" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份Code存在省份表，但是省份名称不存在" vertex="1">
-          <mxGeometry height="60" width="120" x="1166" y="589" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-54" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="场景4.3：省份Code存在省份表，但是省份名称不存在" vertex="1">
+          <mxGeometry height="60" width="221" x="1298" y="596" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-70" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-55" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-68">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="974.5" y="705.1666666666667" as="targetPoint" />
+            <mxPoint x="1029.5" y="702.1666666666667" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-74" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-55" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-67">
@@ -181,8 +186,8 @@
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-78" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-55" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-15">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-55" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份名称存在省份表，省份Code也存在省份表" vertex="1">
-          <mxGeometry height="60" width="120" x="822" y="586" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-55" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="场景4.2：省份名称存在省份表，省份Code也存在省份表" vertex="1">
+          <mxGeometry height="60" width="120" x="939" y="597" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-63" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-58" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-62">
           <mxGeometry relative="1" as="geometry" />
@@ -190,14 +195,14 @@
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-133" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-58" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-61">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-58" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="对比省份名称的Code" vertex="1">
-          <mxGeometry height="60" width="120" x="496" y="712" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-58" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="核查hst_hotel表中province关联的hst_sys_province表的province_code和&lt;div&gt;hst_sys_city中关联的province_code&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="265" x="551" y="709" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-61" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="一致，更新Code" vertex="1">
-          <mxGeometry height="60" width="120" x="383" y="840" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-61" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="一致，填充hst_sys_city关联的province_code" vertex="1">
+          <mxGeometry height="60" width="120" x="386" y="1008" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-62" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="不一致，核查" vertex="1">
-          <mxGeometry height="60" width="120" x="566" y="844" as="geometry" />
+          <mxGeometry height="60" width="120" x="680" y="1008" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-76" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-67" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.56;exitY=1.017;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-72">
           <mxGeometry relative="1" x="0.056" as="geometry" />
@@ -206,16 +211,16 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-67" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份一致，对比城市表里面的省份Code" vertex="1">
-          <mxGeometry height="60" width="120" x="769" y="715" as="geometry" />
+          <mxGeometry height="60" width="120" x="886" y="726" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-68" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份不一致，核查" vertex="1">
-          <mxGeometry height="60" width="120" x="914" y="712" as="geometry" />
+          <mxGeometry height="60" width="120" x="1031" y="723" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-72" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="一致不处理" vertex="1">
-          <mxGeometry height="60" width="120" x="699" y="856" as="geometry" />
+          <mxGeometry height="60" width="120" x="816" y="867" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-73" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="不一致，核查" vertex="1">
-          <mxGeometry height="60" width="120" x="873" y="860" as="geometry" />
+          <mxGeometry height="60" width="120" x="990" y="871" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-87" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-80" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-85">
           <mxGeometry relative="1" as="geometry" />
@@ -224,26 +229,28 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-80" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="一致，对比城市表里面的省份Code" vertex="1">
-          <mxGeometry height="60" width="120" x="1121" y="707" as="geometry" />
+          <mxGeometry height="60" width="120" x="1354" y="714" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-81" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="不一致，核查" vertex="1">
-          <mxGeometry height="60" width="120" x="1266" y="704" as="geometry" />
+          <mxGeometry height="60" width="120" x="1499" y="711" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-85" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="一致不处理" vertex="1">
-          <mxGeometry height="60" width="120" x="1046" y="860" as="geometry" />
+          <mxGeometry height="60" width="120" x="1279" y="867" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-86" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="不一致，核查" vertex="1">
-          <mxGeometry height="60" width="120" x="1205" y="856" as="geometry" />
+          <mxGeometry height="60" width="120" x="1438" y="863" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-92" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-90" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-91">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-90" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份Code不存在省份表，且省份名称也不存在" vertex="1">
-          <mxGeometry height="60" width="120" x="1598" y="595" as="geometry" />
+        <mxCell id="m8Ez13_6EAj-P-pEyYeD-90" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="场景4.4：hst_hotel表中的province在hst_sys_province表中不存在的,province_code在hst_sys_province表中也不存在" vertex="1">
+          <mxGeometry height="60" width="265" x="1647" y="589" as="geometry" />
         </mxCell>
-        <mxCell id="m8Ez13_6EAj-P-pEyYeD-91" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="赋值城市表中的省份Code和名称" vertex="1">
-          <mxGeometry height="60" width="120" x="1600" y="707" as="geometry" />
-        </mxCell>
+        <object label="填充hst_sys_city关联的province_code和province_name" tooltip="select top 10 a.hid,a.country_code,a.[country] ,a.[province_code] , a.[province], a.city_code,a.[city],b.[city_name] ,b.[city_enname] ,b.[city_code],&#xa;  b.province_id, c.[country_code],c.[country_enname] ,c.[country_enname] , d.[province_name] ,d.[province_enname] ,d.[province_code],d.[province_id],&#xa;  p.[province_id] ,p.[province_name] ,p.[province_code] ,p.[province_enname]&#xa;  from [hst_hotel] a with(nolock)&#xa;inner join [hst_sys_city] b with(nolock) on a.[city_code] = b.[city_code]&#xa;inner join [hst_sys_province] p with(nolock) on b.[province_id] = p.[province_id]&#xa;inner join [hst_sys_country] c  with(nolock) on c.[country_code]  = a.[country_code] and b.[country_id] = c.[country_id]&#xa;left join [hst_sys_province] d with(nolock) on c.country_id = d.country_id and  (a.[province] = d.[province_enname] or a.province = d.province_name)&#xa;left join [hst_sys_province] f with(nolock) on c.country_id = f.country_id and  a.province_code = f.province_code&#xa;  where a.[province] &lt;&gt; &#39;&#39; and a.[province_code] &gt;0 and p.province_id &gt; 0 and d.[province_id] is null and f.province_id is null" id="m8Ez13_6EAj-P-pEyYeD-91">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" vertex="1">
+            <mxGeometry height="60" width="216" x="1690" y="769" as="geometry" />
+          </mxCell>
+        </object>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-101" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-93" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-8">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
@@ -257,7 +264,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-93" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="酒店省份名称和省份Code都存在" vertex="1">
-          <mxGeometry height="55" width="126" x="873" y="-219" as="geometry" />
+          <mxGeometry height="55" width="126" x="928" y="-222" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-97" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-94" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-8">
           <mxGeometry relative="1" as="geometry" />
@@ -266,7 +273,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-94" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="酒店省份名称不存在省份Code存在" vertex="1">
-          <mxGeometry height="55" width="126" x="878" y="-81" as="geometry" />
+          <mxGeometry height="55" width="126" x="933" y="-84" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-99" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-95" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-8">
           <mxGeometry relative="1" as="geometry" />
@@ -275,7 +282,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-95" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="酒店省份名称存在，省份Code不存在" vertex="1">
-          <mxGeometry height="55" width="126" x="878" y="85" as="geometry" />
+          <mxGeometry height="55" width="126" x="933" y="82" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-100" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-98" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-8">
           <mxGeometry relative="1" as="geometry" />
@@ -284,43 +291,43 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-98" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="酒店省份不存在，省份Code也不存在" vertex="1">
-          <mxGeometry height="55" width="126" x="881" y="229" as="geometry" />
+          <mxGeometry height="55" width="126" x="936" y="226" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-104" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="获取酒店的国家，国家存在省份表下面，&lt;div&gt;赋值省份Code/省份名称&lt;/div&gt;&lt;div&gt;不存在新增&lt;/div&gt;" vertex="1">
-          <mxGeometry height="55" width="501" x="1289" y="229" as="geometry" />
+          <mxGeometry height="55" width="501" x="1344" y="226" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-108" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="查找省份表里面是否存在名称，不存在&lt;div&gt;新增省份，存在赋值&lt;/div&gt;" vertex="1">
-          <mxGeometry height="55" width="501" x="1302" y="73" as="geometry" />
+          <mxGeometry height="55" width="501" x="1357" y="70" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-110" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="查找省份表里面是否存在Code，&lt;div&gt;不存在：&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215));&quot;&gt;查找省份表是否有这个国家，不存在新增，存在赋值&lt;/span&gt;&lt;/div&gt;&lt;div&gt;存在：赋值（单Code这种有风险）&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="55" width="501" x="1289" y="-81" as="geometry" />
+          <mxGeometry height="55" width="501" x="1344" y="-84" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-129" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-113" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-123">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-113" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份表里面 名称和Code都能对应的&amp;nbsp;" vertex="1">
-          <mxGeometry height="55" width="501" x="1283" y="-420" as="geometry" />
+          <mxGeometry height="55" width="501" x="1338" y="-423" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-128" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-114" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-121">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-114" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份表里面 名称和Code不能对应的&amp;nbsp;" vertex="1">
-          <mxGeometry height="55" width="501" x="1286" y="-344" as="geometry" />
+          <mxGeometry height="55" width="501" x="1341" y="-347" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-119" edge="1" parent="1" source="m8Ez13_6EAj-P-pEyYeD-115" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m8Ez13_6EAj-P-pEyYeD-116">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-115" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="省份表里面 名称和Code都不存在的&amp;nbsp;" vertex="1">
-          <mxGeometry height="55" width="501" x="1286" y="-257" as="geometry" />
+          <mxGeometry height="55" width="501" x="1341" y="-260" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-116" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="新增省份，重新赋值Code" vertex="1">
-          <mxGeometry height="55" width="126" x="1959" y="-257" as="geometry" />
+          <mxGeometry height="55" width="126" x="2014" y="-260" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-121" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="核查/人工更新" vertex="1">
-          <mxGeometry height="55" width="126" x="1957" y="-345" as="geometry" />
+          <mxGeometry height="55" width="126" x="2012" y="-348" as="geometry" />
         </mxCell>
         <mxCell id="m8Ez13_6EAj-P-pEyYeD-123" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="无需处理" vertex="1">
-          <mxGeometry height="55" width="126" x="1964" y="-420" as="geometry" />
+          <mxGeometry height="55" width="126" x="2019" y="-423" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
